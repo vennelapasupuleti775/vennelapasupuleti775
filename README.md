@@ -1,16 +1,57 @@
-## Hi there 👋
+# Hi 👋, I'm Vennela Pasupuleti
 
-<!--
-**vennelapasupuleti775/vennelapasupuleti775** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Data Analyst | AI & ML Student | Python Developer
 
-Here are some ideas to get you started:
+🎓 B.Tech in Artificial Intelligence & Machine Learning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+
+- 📊 Passionate about Data Analytics and Business Intelligence
+- 🐍 Skilled in Python, SQL, Pandas, NumPy, and Data Visualization
+- 📈 Building end-to-end analytics projects using real-world datasets
+- 🌱 Currently learning Machine Learning, Power BI, and Cloud Technologies
+- 🎯 Seeking Data Analyst and AI/ML Internship opportunities
+
+---
+
+## 🛠️ Technical Skills
+
+- Python
+- SQL
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Streamlit
+- Power BI
+- Git
+- GitHub
+- Machine Learning
+- Data Visualization
+
+---
+
+## 🌟 Featured Project
+
+### E-Commerce Customer Analytics Suite
+
+**Features:**
+- Customer Lifetime Value (CLV)
+- RFM Segmentation
+- Cohort Retention Analysis
+- Churn Prediction
+- Interactive Streamlit Dashboard
+
+🔗 Repository:
+https://github.com/vennelapasupuleti775/ecommerce-clv-retention-analytics
+
+---
+
+## 📫 Connect with Me
+
+- GitHub: https://github.com/vennelapasupuleti775
+- LinkedIn: (Add your LinkedIn profile link here)
+
+---
+
+⭐ Thanks for visiting my profile!
