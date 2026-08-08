@@ -50,7 +50,7 @@ https://github.com/vennelapasupuleti775/ecommerce-clv-retention-analytics
 ## 📫 Connect with Me
 
 - GitHub: https://github.com/vennelapasupuleti775
-- LinkedIn: (Add your LinkedIn profile link here)
+- LinkedIn: https://www.linkedin.com/in/vennela-pasupuleti-a70b2b351/
 
 ---
 
